@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AlgoLab · Laboratorio de programación</title>
+    <script>
+        try {
+            const guardado = localStorage.getItem('algolab-tema');
+            if (guardado === 'oscuro' || guardado === 'claro') {
+                document.documentElement.dataset.tema = guardado;
+            }
+        } catch (error) {  }
+    </script>
+    <link rel="stylesheet" href="estilos.css">
+    <script defer src="prism.js" data-manual></script>
+    <script defer src="algoritmos.js"></script>
+    <script defer src="tema.js"></script>
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header class="barra">
+        <div class="contenedor nav">
+            <a class="logo" href="#inicio">algolab<span>.</span></a>
+            <nav aria-label="Principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#ejercicios">Ejercicios</a>
+                <a href="#acerca">Acerca de</a>
+            </nav>
+            <button type="button" id="cambiar-tema" class="tema" aria-pressed="false">☾ Modo oscuro</button>
+        </div>
+    </header>
+    <main id="contenido" class="contenedor" tabindex="-1"></main>
+    <footer>
+        <div class="contenedor pie">
+            <a class="logo" href="#inicio">algolab<span>.</span></a>
+            <span>Laboratorio de programación · Natanael Contreras · 2026</span>
+        </div>
+    </footer>
+</body>
+</html>
